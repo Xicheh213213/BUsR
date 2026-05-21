@@ -1,0 +1,11 @@
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Config
+copy_config.json
+
+# Python
+__pycache__/
+*.py[cod]
